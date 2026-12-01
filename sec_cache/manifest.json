@@ -1,158 +1,150 @@
 {
-  "fetched_at": "2026-11-30T10:56:36+08:00",
+  "fetched_at": "2026-12-01T17:55:02+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-15",
-    "end": "2026-11-29",
+    "start": "2026-11-17",
+    "end": "2026-12-01",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 20,
-  "answered": 20,
+  "requests": 19,
+  "answered": 18,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 598 ms"
+      "detail": "HTTP 200, 59 KB in 783 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 228 ms"
+      "detail": "HTTP 200, 60 KB in 298 ms"
     },
     {
       "name": "Earnings radar, page 3",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=200",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=200",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 591 ms"
-    },
-    {
-      "name": "Earnings radar, page 4",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-15&enddt=2026-11-29&from=300",
-      "ok": true,
-      "detail": "HTTP 200, 17 KB in 940 ms"
+      "detail": "HTTP 200, 6 KB in 302 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 43 ms"
+      "detail": "HTTP 200, 149 KB in 55 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 114 ms"
+      "detail": "HTTP 200, 1 KB in 63 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 271 ms"
+      "detail": "HTTP 200, 361 KB in 40 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 17 ms"
+      "detail": "HTTP 200, 156 KB in 58 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 80 ms"
+      "detail": "HTTP 200, 1 KB in 30 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 238 ms"
+      "detail": "HTTP 200, 657 KB in 193 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 24 ms"
+      "detail": "HTTP 200, 153 KB in 77 ms"
     },
     {
-      "name": "AIB Data Centers Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026120948/index.json",
+      "name": "SurgePays, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226053931/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 139 ms"
+      "detail": "HTTP 200, 1 KB in 29 ms"
     },
     {
-      "name": "AIB Data Centers Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026120948/ea031247901ex99-1.htm",
+      "name": "SurgePays, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226053931/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 140 KB in 272 ms"
+      "detail": "HTTP 200, 79 KB in 36 ms"
     },
     {
-      "name": "HP INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/index.json",
+      "name": "SAN JUAN BASIN ROYALTY TRUST filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526468054/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 101 ms"
+      "detail": "HTTP 200, 1 KB in 29 ms"
     },
     {
-      "name": "HP INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm",
+      "name": "SAN JUAN BASIN ROYALTY TRUST press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526468054/sjt-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 536 KB in 119 ms"
+      "detail": "HTTP 200, 23 KB in 48 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 32 ms"
+      "detail": "HTTP 200, 3,175 KB in 92 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 23 ms"
+      "detail": "HTTP 200, 4,447 KB in 83 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 22 ms"
+      "detail": "HTTP 200, 2,745 KB in 115 ms"
     },
     {
-      "name": "AIB Data Centers Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002070542.json",
+      "name": "SurgePays, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001392694.json",
       "ok": true,
-      "detail": "HTTP 200, 120 KB in 73 ms"
+      "detail": "HTTP 200, 2,293 KB in 404 ms"
     },
     {
-      "name": "HP INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000047217.json",
-      "ok": true,
-      "detail": "HTTP 200, 4,841 KB in 22 ms"
+      "name": "SAN JUAN BASIN ROYALTY TRUST company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000319655.json",
+      "ok": false,
+      "detail": "HTTP 404 from data.sec.gov: the address was not found"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000047217.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001392694.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0002070542.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
     "efts.sec.gov_search-index_from200.json",
-    "efts.sec.gov_search-index_from300.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
+    "www.sec.gov_Archives_edgar_data_1392694_000149315226053931_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1392694_000149315226053931_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_2070542_000121390026120948_ea031247901ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_2070542_000121390026120948_index.json",
-    "www.sec.gov_Archives_edgar_data_47217_000004721726000054_hp103126exhibit991q426.htm",
-    "www.sec.gov_Archives_edgar_data_47217_000004721726000054_index.json"
+    "www.sec.gov_Archives_edgar_data_319655_000119312526468054_index.json",
+    "www.sec.gov_Archives_edgar_data_319655_000119312526468054_sjt-ex99_1.htm"
   ]
 }
