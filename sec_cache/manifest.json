@@ -1,150 +1,144 @@
 {
-  "fetched_at": "2026-12-01T18:10:55+08:00",
+  "fetched_at": "2026-12-03T00:46:58+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-17",
-    "end": "2026-12-01",
+    "start": "2026-11-18",
+    "end": "2026-12-02",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 19,
+  "requests": 18,
   "answered": 18,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 201 ms"
+      "detail": "HTTP 200, 59 KB in 722 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-18&enddt=2026-12-02&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 57 ms"
-    },
-    {
-      "name": "Earnings radar, page 3",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-17&enddt=2026-12-01&from=200",
-      "ok": true,
-      "detail": "HTTP 200, 6 KB in 239 ms"
+      "detail": "HTTP 200, 53 KB in 675 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 55 ms"
+      "detail": "HTTP 200, 148 KB in 168 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 116 ms"
+      "detail": "HTTP 200, 1 KB in 154 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 87 ms"
+      "detail": "HTTP 200, 361 KB in 101 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 55 ms"
+      "detail": "HTTP 200, 156 KB in 121 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 96 ms"
+      "detail": "HTTP 200, 1 KB in 38 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 84 ms"
+      "detail": "HTTP 200, 657 KB in 157 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 59 ms"
+      "detail": "HTTP 200, 153 KB in 130 ms"
     },
     {
-      "name": "SurgePays, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226053931/index.json",
+      "name": "CRACKER BARREL OLD COUNTRY STORE, INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067294/000110465926133605/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 163 ms"
+      "detail": "HTTP 200, 1 KB in 34 ms"
     },
     {
-      "name": "SurgePays, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1392694/000149315226053931/ex99-1.htm",
+      "name": "CRACKER BARREL OLD COUNTRY STORE, INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067294/000110465926133605/tm2630883d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 79 KB in 250 ms"
+      "detail": "HTTP 200, 191 KB in 39 ms"
     },
     {
-      "name": "SAN JUAN BASIN ROYALTY TRUST filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526468054/index.json",
+      "name": "Magnera Corp filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/41719/000114036126044950/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 90 ms"
+      "detail": "HTTP 200, 1 KB in 53 ms"
     },
     {
-      "name": "SAN JUAN BASIN ROYALTY TRUST press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526468054/sjt-ex99_1.htm",
+      "name": "Magnera Corp press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/41719/000114036126044950/ef20086010_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 23 KB in 74 ms"
+      "detail": "HTTP 200, 372 KB in 64 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 88 ms"
+      "detail": "HTTP 200, 3,175 KB in 81 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 107 ms"
+      "detail": "HTTP 200, 4,447 KB in 135 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 85 ms"
+      "detail": "HTTP 200, 2,745 KB in 200 ms"
     },
     {
-      "name": "SurgePays, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001392694.json",
+      "name": "CRACKER BARREL OLD COUNTRY STORE, INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067294.json",
       "ok": true,
-      "detail": "HTTP 200, 2,293 KB in 324 ms"
+      "detail": "HTTP 200, 2,611 KB in 138 ms"
     },
     {
-      "name": "SAN JUAN BASIN ROYALTY TRUST company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000319655.json",
-      "ok": false,
-      "detail": "HTTP 404 from data.sec.gov: the address was not found"
+      "name": "Magnera Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000041719.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,957 KB in 105 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000041719.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001067294.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001392694.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "efts.sec.gov_search-index_from200.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1392694_000149315226053931_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1392694_000149315226053931_index.json",
+    "www.sec.gov_Archives_edgar_data_1067294_000110465926133605_index.json",
+    "www.sec.gov_Archives_edgar_data_1067294_000110465926133605_tm2630883d1_ex99-1.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_319655_000119312526468054_index.json",
-    "www.sec.gov_Archives_edgar_data_319655_000119312526468054_sjt-ex99_1.htm"
+    "www.sec.gov_Archives_edgar_data_41719_000114036126044950_ef20086010_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_41719_000114036126044950_index.json"
   ]
 }
