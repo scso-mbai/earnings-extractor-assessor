@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T10:30:13+08:00",
+  "fetched_at": "2026-12-07T10:53:04+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,115 +16,115 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-22&enddt=2026-12-06",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 451 ms"
+      "detail": "HTTP 200, 59 KB in 112 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-22&enddt=2026-12-06&from=100",
       "ok": true,
-      "detail": "HTTP 200, 43 KB in 388 ms"
+      "detail": "HTTP 200, 43 KB in 127 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 136 ms"
+      "detail": "HTTP 200, 148 KB in 90 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 147 ms"
+      "detail": "HTTP 200, 1 KB in 76 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 149 ms"
+      "detail": "HTTP 200, 361 KB in 90 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 82 ms"
+      "detail": "HTTP 200, 156 KB in 46 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 93 ms"
+      "detail": "HTTP 200, 1 KB in 48 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 326 ms"
+      "detail": "HTTP 200, 657 KB in 117 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 153 ms"
+      "detail": "HTTP 200, 153 KB in 60 ms"
     },
     {
       "name": "CITY THERAPEUTICS, INC. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 425 ms"
+      "detail": "HTTP 200, 1 KB in 86 ms"
     },
     {
       "name": "CITY THERAPEUTICS, INC. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/tm2630160d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 84 KB in 256 ms"
+      "detail": "HTTP 200, 84 KB in 418 ms"
     },
     {
       "name": "SEMTECH CORP filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/88941/000008894126000045/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 124 ms"
+      "detail": "HTTP 200, 1 KB in 118 ms"
     },
     {
       "name": "SEMTECH CORP filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/88941/000008894126000045/0000088941-26-000045-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 233 ms"
+      "detail": "HTTP 200, 10 KB in 51 ms"
     },
     {
       "name": "SEMTECH CORP press release",
       "url": "https://www.sec.gov/Archives/edgar/data/88941/000008894126000045/smtc-10252026x8k991.htm",
       "ok": true,
-      "detail": "HTTP 200, 505 KB in 169 ms"
+      "detail": "HTTP 200, 505 KB in 92 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 133 ms"
+      "detail": "HTTP 200, 3,175 KB in 160 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 132 ms"
+      "detail": "HTTP 200, 4,447 KB in 94 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 193 ms"
+      "detail": "HTTP 200, 2,745 KB in 164 ms"
     },
     {
       "name": "CITY THERAPEUTICS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002143850.json",
       "ok": true,
-      "detail": "HTTP 200, 80 KB in 76 ms"
+      "detail": "HTTP 200, 80 KB in 107 ms"
     },
     {
       "name": "SEMTECH CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000088941.json",
       "ok": true,
-      "detail": "HTTP 200, 3,860 KB in 199 ms"
+      "detail": "HTTP 200, 3,860 KB in 374 ms"
     }
   ],
   "files": [
