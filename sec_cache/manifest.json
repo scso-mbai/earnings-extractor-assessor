@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T17:37:11+08:00",
+  "fetched_at": "2026-12-17T09:46:05+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,129 +16,129 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 60 ms"
+      "detail": "HTTP 200, 59 KB in 128 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16&from=100",
       "ok": true,
-      "detail": "HTTP 200, 49 KB in 37 ms"
+      "detail": "HTTP 200, 57 KB in 120 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 170 ms"
+      "detail": "HTTP 200, 149 KB in 205 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 58 ms"
+      "detail": "HTTP 200, 1 KB in 122 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 87 ms"
+      "detail": "HTTP 200, 361 KB in 127 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 116 ms"
+      "detail": "HTTP 200, 156 KB in 84 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 63 ms"
+      "detail": "HTTP 200, 2 KB in 76 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 80 ms"
+      "detail": "HTTP 200, 657 KB in 146 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 44 ms"
+      "detail": "HTTP 200, 153 KB in 115 ms"
     },
     {
-      "name": "NewtekOne, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/index.json",
+      "name": "ChargePoint Holdings, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 63 ms"
+      "detail": "HTTP 200, 1 KB in 77 ms"
     },
     {
-      "name": "NewtekOne, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
+      "name": "ChargePoint Holdings, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/0001628280-26-077081-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 11 KB in 66 ms"
+      "detail": "HTTP 200, 10 KB in 99 ms"
     },
     {
-      "name": "NewtekOne, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
+      "name": "ChargePoint Holdings, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 84 ms"
+      "detail": "HTTP 200, 302 KB in 116 ms"
     },
     {
-      "name": "GameStop Corp. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/index.json",
+      "name": "DAKTRONICS INC /SD/ filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 58 ms"
+      "detail": "HTTP 200, 2 KB in 103 ms"
     },
     {
-      "name": "GameStop Corp. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/0001326380-26-000074-index.htm",
+      "name": "DAKTRONICS INC /SD/ filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/0001628280-26-078138-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 160 ms"
+      "detail": "HTTP 200, 11 KB in 90 ms"
     },
     {
-      "name": "GameStop Corp. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/a991-fy26q3earningsrelease.htm",
+      "name": "DAKTRONICS INC /SD/ press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/915779/000162828026078138/dakt-20261031x8kexx991.htm",
       "ok": true,
-      "detail": "HTTP 200, 606 KB in 89 ms"
+      "detail": "HTTP 200, 412 KB in 127 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 74 ms"
+      "detail": "HTTP 200, 3,175 KB in 127 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 121 ms"
+      "detail": "HTTP 200, 4,447 KB in 103 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 60 ms"
+      "detail": "HTTP 200, 2,745 KB in 175 ms"
     },
     {
-      "name": "NewtekOne, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
+      "name": "ChargePoint Holdings, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001777393.json",
       "ok": true,
-      "detail": "HTTP 200, 1,257 KB in 263 ms"
+      "detail": "HTTP 200, 1,396 KB in 94 ms"
     },
     {
-      "name": "GameStop Corp. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326380.json",
+      "name": "DAKTRONICS INC /SD/ company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000915779.json",
       "ok": true,
-      "detail": "HTTP 200, 3,457 KB in 156 ms"
+      "detail": "HTTP 200, 3,317 KB in 209 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000915779.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001326380.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001587987.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001777393.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
@@ -146,13 +146,13 @@
     "efts.sec.gov_search-index_from100.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
-    "www.sec.gov_Archives_edgar_data_1326380_000132638026000074_0001326380-26-000074-index.htm",
-    "www.sec.gov_Archives_edgar_data_1326380_000132638026000074_a991-fy26q3earningsrelease.htm",
-    "www.sec.gov_Archives_edgar_data_1326380_000132638026000074_index.json",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_0001628280-26-079107-index.htm",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_a4q26dividendannouncemen.htm",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
-    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json"
+    "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
+    "www.sec.gov_Archives_edgar_data_1777393_000162828026077081_0001628280-26-077081-index.htm",
+    "www.sec.gov_Archives_edgar_data_1777393_000162828026077081_chpt8-kerfy2027q3exx991.htm",
+    "www.sec.gov_Archives_edgar_data_1777393_000162828026077081_index.json",
+    "www.sec.gov_Archives_edgar_data_915779_000162828026078138_0001628280-26-078138-index.htm",
+    "www.sec.gov_Archives_edgar_data_915779_000162828026078138_dakt-20261031x8kexx991.htm",
+    "www.sec.gov_Archives_edgar_data_915779_000162828026078138_index.json"
   ]
 }
