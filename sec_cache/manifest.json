@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T08:26:13+08:00",
+  "fetched_at": "2026-12-19T08:53:09+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,109 +16,109 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 265 ms"
+      "detail": "HTTP 200, 59 KB in 754 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-04&enddt=2026-12-18&from=100",
       "ok": true,
-      "detail": "HTTP 200, 44 KB in 175 ms"
+      "detail": "HTTP 200, 44 KB in 515 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 25 ms"
+      "detail": "HTTP 200, 148 KB in 59 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 141 ms"
+      "detail": "HTTP 200, 1 KB in 58 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 198 ms"
+      "detail": "HTTP 200, 361 KB in 281 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 23 ms"
+      "detail": "HTTP 200, 156 KB in 26 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 58 ms"
+      "detail": "HTTP 200, 2 KB in 100 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 365 ms"
+      "detail": "HTTP 200, 657 KB in 184 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 21 ms"
+      "detail": "HTTP 200, 153 KB in 31 ms"
     },
     {
       "name": "Optex Systems Holdings Inc filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 138 ms"
+      "detail": "HTTP 200, 1 KB in 70 ms"
     },
     {
       "name": "Optex Systems Holdings Inc press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1397016/000149315226057038/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 85 KB in 85 ms"
+      "detail": "HTTP 200, 85 KB in 47 ms"
     },
     {
       "name": "POWERCOMPUTE, INC. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526492688/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 83 ms"
+      "detail": "HTTP 200, 1 KB in 45 ms"
     },
     {
       "name": "POWERCOMPUTE, INC. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1640384/000119312526492688/lmfa-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 29 KB in 124 ms"
+      "detail": "HTTP 200, 29 KB in 75 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 101 ms"
+      "detail": "HTTP 200, 3,175 KB in 37 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 61 ms"
+      "detail": "HTTP 200, 4,447 KB in 40 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 45 ms"
+      "detail": "HTTP 200, 2,745 KB in 55 ms"
     },
     {
       "name": "Optex Systems Holdings Inc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001397016.json",
       "ok": true,
-      "detail": "HTTP 200, 2,008 KB in 840 ms"
+      "detail": "HTTP 200, 2,008 KB in 38 ms"
     },
     {
       "name": "POWERCOMPUTE, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001640384.json",
       "ok": true,
-      "detail": "HTTP 200, 1,629 KB in 293 ms"
+      "detail": "HTTP 200, 1,629 KB in 24 ms"
     }
   ],
   "files": [
