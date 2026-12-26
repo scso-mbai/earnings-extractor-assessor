@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T09:07:13+08:00",
+  "fetched_at": "2026-12-26T09:45:08+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,115 +16,115 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-11&enddt=2026-12-25",
       "ok": true,
-      "detail": "HTTP 200, 61 KB in 287 ms"
+      "detail": "HTTP 200, 61 KB in 56 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-11&enddt=2026-12-25&from=100",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 819 ms"
+      "detail": "HTTP 200, 10 KB in 29 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 76 ms"
+      "detail": "HTTP 200, 148 KB in 68 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 44 ms"
+      "detail": "HTTP 200, 1 KB in 99 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 49 ms"
+      "detail": "HTTP 200, 361 KB in 105 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 63 ms"
+      "detail": "HTTP 200, 156 KB in 34 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 30 ms"
+      "detail": "HTTP 200, 2 KB in 63 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 126 ms"
+      "detail": "HTTP 200, 657 KB in 171 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 59 ms"
+      "detail": "HTTP 200, 153 KB in 46 ms"
     },
     {
       "name": "R F INDUSTRIES LTD filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 33 ms"
+      "detail": "HTTP 200, 2 KB in 81 ms"
     },
     {
       "name": "R F INDUSTRIES LTD filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/0001437749-26-040448-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 54 ms"
+      "detail": "HTTP 200, 10 KB in 99 ms"
     },
     {
       "name": "R F INDUSTRIES LTD press release",
       "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm",
       "ok": true,
-      "detail": "HTTP 200, 331 KB in 56 ms"
+      "detail": "HTTP 200, 331 KB in 135 ms"
     },
     {
       "name": "PURE BIOSCIENCE, INC. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 31 ms"
+      "detail": "HTTP 200, 1 KB in 176 ms"
     },
     {
       "name": "PURE BIOSCIENCE, INC. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 42 KB in 55 ms"
+      "detail": "HTTP 200, 42 KB in 303 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 82 ms"
+      "detail": "HTTP 200, 3,175 KB in 61 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 96 ms"
+      "detail": "HTTP 200, 4,447 KB in 62 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 75 ms"
+      "detail": "HTTP 200, 2,745 KB in 48 ms"
     },
     {
       "name": "R F INDUSTRIES LTD company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000740664.json",
       "ok": true,
-      "detail": "HTTP 200, 2,458 KB in 230 ms"
+      "detail": "HTTP 200, 2,458 KB in 463 ms"
     },
     {
       "name": "PURE BIOSCIENCE, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001006028.json",
       "ok": true,
-      "detail": "HTTP 200, 1,594 KB in 244 ms"
+      "detail": "HTTP 200, 1,594 KB in 258 ms"
     }
   ],
   "files": [
