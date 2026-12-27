@@ -1,135 +1,128 @@
 {
-  "fetched_at": "2026-12-26T09:45:08+08:00",
+  "fetched_at": "2026-12-27T08:41:08+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-11",
-    "end": "2026-12-25",
+    "start": "2026-12-12",
+    "end": "2026-12-26",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 19,
-  "answered": 19,
+  "requests": 18,
+  "answered": 17,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-11&enddt=2026-12-25",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-12&enddt=2026-12-26",
       "ok": true,
-      "detail": "HTTP 200, 61 KB in 56 ms"
+      "detail": "HTTP 200, 61 KB in 841 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-11&enddt=2026-12-25&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-12&enddt=2026-12-26&from=100",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 29 ms"
+      "detail": "HTTP 200, 5 KB in 217 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 68 ms"
+      "detail": "HTTP 200, 148 KB in 104 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 99 ms"
+      "detail": "HTTP 200, 1 KB in 112 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 105 ms"
+      "detail": "HTTP 200, 361 KB in 213 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 34 ms"
+      "detail": "HTTP 200, 156 KB in 60 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 63 ms"
+      "detail": "HTTP 200, 2 KB in 57 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 171 ms"
+      "detail": "HTTP 200, 657 KB in 88 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 46 ms"
+      "detail": "HTTP 200, 153 KB in 105 ms"
     },
     {
-      "name": "R F INDUSTRIES LTD filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/index.json",
+      "name": "RCI HOSPITALITY HOLDINGS, INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 81 ms"
+      "detail": "HTTP 200, 1 KB in 58 ms"
     },
     {
-      "name": "R F INDUSTRIES LTD filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/0001437749-26-040448-index.htm",
+      "name": "RCI HOSPITALITY HOLDINGS, INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/935419/000162828026078908/ex991_pressreleasefor09302.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 99 ms"
+      "detail": "HTTP 200, 714 KB in 88 ms"
     },
     {
-      "name": "R F INDUSTRIES LTD press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/740664/000143774926040448/ex_1060179.htm",
-      "ok": true,
-      "detail": "HTTP 200, 331 KB in 135 ms"
-    },
-    {
-      "name": "PURE BIOSCIENCE, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/index.json",
+      "name": "CROSS TIMBERS ROYALTY TRUST filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/index.json",
       "ok": true,
       "detail": "HTTP 200, 1 KB in 176 ms"
     },
     {
-      "name": "PURE BIOSCIENCE, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/ex99-1.htm",
+      "name": "CROSS TIMBERS ROYALTY TRUST press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/crt-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 42 KB in 303 ms"
+      "detail": "HTTP 200, 37 KB in 168 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 61 ms"
+      "detail": "HTTP 200, 3,175 KB in 125 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 62 ms"
+      "detail": "HTTP 200, 4,447 KB in 185 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 48 ms"
+      "detail": "HTTP 200, 2,745 KB in 172 ms"
     },
     {
-      "name": "R F INDUSTRIES LTD company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000740664.json",
+      "name": "RCI HOSPITALITY HOLDINGS, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000935419.json",
       "ok": true,
-      "detail": "HTTP 200, 2,458 KB in 463 ms"
+      "detail": "HTTP 200, 3,835 KB in 307 ms"
     },
     {
-      "name": "PURE BIOSCIENCE, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001006028.json",
-      "ok": true,
-      "detail": "HTTP 200, 1,594 KB in 258 ms"
+      "name": "CROSS TIMBERS ROYALTY TRUST company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000881787.json",
+      "ok": false,
+      "detail": "HTTP 404 from data.sec.gov: the address was not found"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000740664.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001006028.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000935419.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
@@ -138,14 +131,13 @@
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1006028_000149315226056663_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1006028_000149315226056663_index.json",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_amzn-20260930xex991.htm",
     "www.sec.gov_Archives_edgar_data_1018724_000101872426000038_index.json",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_googexhibit991q32026.htm",
     "www.sec.gov_Archives_edgar_data_1652044_000165204426000080_index.json",
-    "www.sec.gov_Archives_edgar_data_740664_000143774926040448_0001437749-26-040448-index.htm",
-    "www.sec.gov_Archives_edgar_data_740664_000143774926040448_ex_1060179.htm",
-    "www.sec.gov_Archives_edgar_data_740664_000143774926040448_index.json"
+    "www.sec.gov_Archives_edgar_data_881787_000119312526502649_crt-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_881787_000119312526502649_index.json",
+    "www.sec.gov_Archives_edgar_data_935419_000162828026078908_ex991_pressreleasefor09302.htm",
+    "www.sec.gov_Archives_edgar_data_935419_000162828026078908_index.json"
   ]
 }
