@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T09:00:05+08:00",
+  "fetched_at": "2026-12-28T09:41:41+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,115 +16,115 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-13&enddt=2026-12-27",
       "ok": true,
-      "detail": "HTTP 200, 61 KB in 1012 ms"
+      "detail": "HTTP 200, 61 KB in 151 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-13&enddt=2026-12-27&from=100",
       "ok": true,
-      "detail": "HTTP 200, 5 KB in 880 ms"
+      "detail": "HTTP 200, 5 KB in 789 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 75 ms"
+      "detail": "HTTP 200, 148 KB in 65 ms"
     },
     {
       "name": "Alphabet filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 76 ms"
+      "detail": "HTTP 200, 1 KB in 70 ms"
     },
     {
       "name": "Alphabet press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
       "ok": true,
-      "detail": "HTTP 200, 361 KB in 97 ms"
+      "detail": "HTTP 200, 361 KB in 283 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 40 ms"
+      "detail": "HTTP 200, 156 KB in 49 ms"
     },
     {
       "name": "Amazon filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 48 ms"
+      "detail": "HTTP 200, 2 KB in 74 ms"
     },
     {
       "name": "Amazon press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 657 KB in 89 ms"
+      "detail": "HTTP 200, 657 KB in 130 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 43 ms"
+      "detail": "HTTP 200, 153 KB in 16 ms"
     },
     {
       "name": "DAILY JOURNAL CORP filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 72 ms"
+      "detail": "HTTP 200, 1 KB in 76 ms"
     },
     {
       "name": "DAILY JOURNAL CORP filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 101 ms"
+      "detail": "HTTP 200, 10 KB in 81 ms"
     },
     {
       "name": "DAILY JOURNAL CORP press release",
       "url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/ex_1012224.htm",
       "ok": true,
-      "detail": "HTTP 200, 184 KB in 132 ms"
+      "detail": "HTTP 200, 184 KB in 56 ms"
     },
     {
       "name": "CHAMPIONS ONCOLOGY, INC. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026079042/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 133 ms"
+      "detail": "HTTP 200, 2 KB in 136 ms"
     },
     {
       "name": "CHAMPIONS ONCOLOGY, INC. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/771856/000162828026079042/csbr8-k10312026ex991xq2.htm",
       "ok": true,
-      "detail": "HTTP 200, 214 KB in 186 ms"
+      "detail": "HTTP 200, 214 KB in 86 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 65 ms"
+      "detail": "HTTP 200, 3,175 KB in 61 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 64 ms"
+      "detail": "HTTP 200, 4,447 KB in 46 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 55 ms"
+      "detail": "HTTP 200, 2,745 KB in 68 ms"
     },
     {
       "name": "DAILY JOURNAL CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000783412.json",
       "ok": true,
-      "detail": "HTTP 200, 2,138 KB in 369 ms"
+      "detail": "HTTP 200, 2,138 KB in 50 ms"
     },
     {
       "name": "CHAMPIONS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000771856.json",
       "ok": true,
-      "detail": "HTTP 200, 2,261 KB in 306 ms"
+      "detail": "HTTP 200, 2,261 KB in 51 ms"
     }
   ],
   "files": [
